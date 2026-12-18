@@ -1,0 +1,12 @@
+{
+  "name": "profile-assets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Weekly GitHub contribution graph + LinkedIn card screenshots",
+  "scripts": {
+    "shot": "node screenshot.js"
+  },
+  "dependencies": {
+    "puppeteer": "^26.3.0"
+  }
+}
